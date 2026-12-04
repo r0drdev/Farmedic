@@ -47,7 +47,7 @@ deactivate
 ```
 
 ## Observações
-
+- Usuário: admin Senha: admin123456789
 - Sempre execute os comandos dentro da pasta `Estoque2026.2`.
 - Ative a `.venv` antes de iniciar o servidor.
 - Não feche o terminal enquanto estiver utilizando o servidor local.
